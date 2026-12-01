@@ -1,0 +1,394 @@
+{
+  "@context": {
+    "gs1": "https://ref.gs1.org/voc/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "schema": "https://schema.org/"
+  },
+  "@graph": [
+    {
+      "@type": "gs1:Organization",
+      "@id": "https://id.gs1.org/01/05060731140005",
+      "gs1:organizationName": [
+        {
+          "@value": "Conwy Kombucha Limited",
+          "@language": "en"
+        }
+      ],
+      "gs1:organizationRole": {"@id": "gs1:OrganizationRoleType-MANUFACTURER_OF_GOODS"},
+      "gs1:globalLocationNumber": "05060731140005",
+      "gs1:address": [
+        {
+          "gs1:organizationName": [
+            {
+              "@value": "Conwy Kombucha Limited",
+              "@language": "en"
+            }
+          ],
+          "gs1:streetAddress": [
+            {
+              "@value": "Units 15-17, Morfa Business Park",
+              "@language": "en"
+            }
+          ],
+          "gs1:addressLocality": [
+            {
+              "@value": "Ffordd Sam Pari, Conwy",
+              "@language": "en"
+            }
+          ],
+          "gs1:postalCode": "LL32 8HH",
+          "gs1:addressCountry": {
+            "gs1:countryCode": "GB",
+            "@type": "gs1:Country"
+          },
+          "@type": "gs1:PostalAddress"
+        }
+      ],
+      "gs1:contactPoint": [
+        {
+          "gs1:contactType": [
+            {
+              "@value": "Enquires",
+              "@language": "en"
+            }
+          ],
+          "gs1:email": "hello@blightybooch.com",
+          "gs1:telephone": "07976116784",
+          "@type": "gs1:ContactPoint"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoProduct",
+      "@id": "https://id.gs1.org/01/05060731140012",
+      "gs1:gtin": "05060731140012",
+      "gs1:pip": [
+        {
+          "@id": "https://blightybooch.com/products/blighty-booch-kombucha-original-organic"
+        }
+      ],
+      "gs1:brand": {
+        "gs1:brandName": [
+          {
+            "@value": "Blighty Booch Kombucha",
+            "@language": "en"
+          }
+        ],
+        "@type": "gs1:Brand"
+      },
+      "gs1:productName": {
+        "@value": "Organic Original Kombucha",
+        "@language": "en"
+      },
+      "gs1:productDescription": {
+        "@value": "Blighty Booch Organic Original Kombucha 330 ML",
+        "@language": "en"
+      },
+      "gs1:additionalProductDescription": {
+        "@value": "Experience authentic wellness with our award-winning Original Blighty Booch Kombucha. This naturally sparkling, unpasteurised living tea is traditionally small-batch brewed using our signature “Blighty Brew” single origin, whole leaf and bud tea. With its distinctive dark caramel colour and refreshingly tart profile, it’s the perfect non-alcoholic alternative for health-conscious consumers. Certified Organic and Vegan Society registered. Discover the pure essence of traditional kombucha with our Original Blighty Booch. This unpasteurised, living kombucha delivers natural probiotics in every sip, supporting gut health and overall wellness through our carefully crafted fermentation process. Our Original brew features a complex flavour profile with subtle apple notes and a pleasantly tart finish, naturally carbonated through authentic SCOBY fermentation. The rich, dark caramel colour signals the potent antioxidants within, while the characteristic vinegar scent confirms you’re enjoying genuine, traditionally-brewed kombucha. Each small batch is meticulously crafted using our premium 'Blighty Brew' whole leaf and bud tea, ensuring consistent quality and authentic flavour. Certified Organic and proudly registered with the Vegan Society our Original Kombucha contains no artificial ingredients, preservatives or added sugars beyond what’s needed for fermentation. Perfect as a refreshing daily wellness ritual or as a sophisticated non-alcoholic alternative for social occasions.",
+        "@language": "en"
+      },
+      "gs1:productMarketingMessage": {
+        "@value": "Blighty Booch Metabolome Research: Blighty Booch Organic Kombucha is a family-owned business operating from SALSA, OF&G Organic, and Vegan Certified premises. We produce high-quality organic Kombucha following a natural and authentic method of production. We are a Great Taste Producer and the winner of Wales Food And Drink Awards Artisanal Producer 2023. In 2024 we were recognised as a finalist for the Innovation Award. In 2020 our Blighty Booch Ginger Kombucha was recognised as a Top 50 product out of 12,700 entries in the 2020 Great Taste Awards. The potential health benefits of our Blighty Booch Kombucha fermented tea for physical health and mental well-being are currently being tested by researchers at Aberystwyth University thanks to an Innovate UK grant. We are collaborating with scientists to see how anti-inflammatory and other beneficial properties found in Kombucha may be enhanced and validated. The human gut is teeming with life: it is home to more than 1,000 species of bacteria that help with digestion, produce signaling molecules for other organs and assist the immune system. Over an eight-week period, a group of healthy individuals was monitored for cognitive and behavioural performance, with inflammation and metabolomics of blood and urine samples after drinking Blighty Booch Kombucha. The Head of the Department of Psychology at Aberystwyth University explained the direct link between the gut and the brain and is exploring how fermented products like kombucha can support both physical and mental well-being.",
+        "@language": "en"
+      },
+      "gs1:consumerStorageInstructions": {
+        "@value": "Keep cool in fridge for 12 months. Product is live so continues to condition.",
+        "@language": "en"
+      },
+      "gs1:ingredient": [
+        {
+          "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+          "gs1:ingredientSequence": {
+            "@type": "xsd:integer",
+            "@value": 1
+          },
+          "gs1:ingredientName": [
+            {
+              "@value": "Water",
+              "@language": "en"
+            }
+          ]
+        },
+        {
+          "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+          "gs1:ingredientSequence": {
+            "@type": "xsd:integer",
+            "@value": 2
+          },
+          "gs1:ingredientName": [
+            {
+              "@value": "Sugar",
+              "@language": "en"
+            }
+          ]
+        },
+        {
+          "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+          "gs1:ingredientSequence": {
+            "@type": "xsd:integer",
+            "@value": 3
+          },
+          "gs1:ingredientName": [
+            {
+              "@value": "Black Tea",
+              "@language": "en"
+            }
+          ]
+        },
+        {
+          "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+          "gs1:ingredientSequence": {
+            "@type": "xsd:integer",
+            "@value": 4
+          },
+          "gs1:ingredientName": [
+            {
+              "@value": "Live Kombucha Culture",
+              "@language": "en"
+            }
+          ]
+        }
+      ],
+      "gs1:nutrientBasisQuantityType": {
+        "@id": "gs1:NutrientBasisQuantityCode-BY_MEASURE"
+      },
+      "gs1:nutrientMeasurementPrecision": {
+        "@id": "gs1:MeasurementPrecisionCode-EXACT"
+      },
+      "gs1:nutrientBasisQuantity": {
+        "gs1:value": {"@value": "100", "@type": "xsd:float"},
+        "gs1:unitCode": "GRM",
+        "@type": "gs1:QuantitativeValue"
+      },
+      "gs1:energyPerNutrientBasis": [
+        {
+          "gs1:value": {
+            "@value": "126",
+            "@type": "xsd:float"
+          },
+          "gs1:unitCode": "KJO",
+          "@type": "gs1:NutritionMeasurementType"
+        },
+        {
+          "gs1:value": {
+            "@value": "30",
+            "@type": "xsd:float"
+          },
+          "gs1:unitCode": "E14",
+          "@type": "gs1:NutritionMeasurementType"
+        }
+      ],
+      "gs1:fatPerNutrientBasis": {
+        "gs1:value": {
+          "@value": "0.5",
+          "@type": "xsd:float"
+        },
+        "gs1:unitCode": "GRM",
+        "@type": "gs1:NutritionMeasurementType"
+      },
+      "gs1:saturatedFatPerNutrientBasis": {
+        "gs1:value": {
+          "@value": "0.1",
+          "@type": "xsd:float"
+        },
+        "gs1:unitCode": "GRM",
+        "@type": "gs1:NutritionMeasurementType"
+      },
+      "gs1:carbohydratesPerNutrientBasis": {
+        "gs1:value": {
+          "@value": "6.7",
+          "@type": "xsd:float"
+        },
+        "gs1:unitCode": "GRM",
+        "@type": "gs1:NutritionMeasurementType"
+      },
+      "gs1:sugarsPerNutrientBasis": {
+        "gs1:value": {
+          "@value": "6.7",
+          "@type": "xsd:float"
+        },
+        "gs1:unitCode": "GRM",
+        "@type": "gs1:NutritionMeasurementType"
+      },
+      "gs1:saltPerNutrientBasis": {
+        "gs1:value": {
+          "@value": "0",
+          "@type": "xsd:float"
+        },
+        "gs1:unitCode": "GRM",
+        "@type": "gs1:NutritionMeasurementType"
+      },
+      "gs1:proteinPerNutrientBasis": {
+        "gs1:value": {
+          "@value": "0.1",
+          "@type": "xsd:float"
+        },
+        "gs1:unitCode": "GRM",
+        "@type": "gs1:NutritionMeasurementType"
+      },
+      "gs1:netContent": {
+        "@type": "gs1:QuantitativeValue",
+        "gs1:value": {
+          "@value": "330",
+          "@type": "xsd:float"
+        },
+        "gs1:unitCode": "MLT"
+      },
+      "gs1:dietCode": [
+        {
+          "gs1:dietType": {
+            "@id": "gs1:DietTypeCode-VEGAN"
+          },
+          "@type": "gs1:DietTypeCodeDetails"
+        },
+        {
+          "gs1:dietType": {
+            "@id": "gs1:DietTypeCode-VEGETARIAN"
+          },
+          "@type": "gs1:DietTypeCodeDetails"
+        },
+        {
+          "gs1:dietType": {
+            "@id": "gs1:DietTypeCode-FREE_FROM_GLUTEN"
+          },
+          "@type": "gs1:DietTypeCodeDetails"
+        }
+      ],
+      "gs1:servingSize": {
+        "gs1:value": {"@value": "330", "@type": "xsd:float"},
+        "gs1:unitCode": "MLT",
+        "@type": "gs1:QuantitativeValue"
+      },
+      "gs1:numberOfServingsPerPackage": {
+        "@value": "1",
+        "@type": "xsd:float"
+      },
+      "gs1:relatedImage": [
+        {
+          "@id": "https://blightybooch.com/cdn/shop/files/IMG_3235A34D2FB9-1_c9d0108a-0ea7-44d9-9d9b-97067a199bdd.jpg",
+          "@description": "Product image"
+        }
+      ],
+      "gs1:nutritionalClaimStatement": [
+        {
+          "@value": "No artificial ingredients, preservatives or added sugars.  No top-14 allergens",
+          "@language": "en"
+        }
+      ],
+      "gs1:hasRetailers": [
+        {
+          "@id": "https://blightybooch.com/products/blighty-booch-kombucha-original-organic",
+          "@description": "Brand website"
+        }
+      ],
+      "gs1:certificationInfo": [
+        {
+          "@id": "https://www.vegansociety.com/search/products/s",
+          "@description": "Vegan Society"
+        }
+      ],
+      "packagingMaterial": [
+        {
+          "packagingMaterialType": {
+            "@id": "gs1:PackagingMaterialTypeCode-GLASS"
+          },
+          "@type": "gs1:PackagingMaterialDetails"
+        }
+      ],
+      "gs1:packaging": {
+        "gs1:packagingRecyclingProcessType": [
+          {
+            "@id": "gs1:PackagingRecyclingProcessTypeCode-RECYCLABLE"
+          }
+        ],
+        "@type": "gs1:PackagingDetails"
+      },
+      "schema:hasPart": {
+        "@type": "schema:FAQPage",
+        "schema:mainEntity": [
+          {
+            "@type": "schema:Question",
+            "schema:name": "Is Kombucha good for me?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "Proven health benefits of kombucha are that is contains l-theanine which helps to improve concentration. It also contains post-biotics like short chain fatty acids and glucuronic acids."
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "What’s that floaty bit / sediment?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "That is the SCOBY and active yeasts. They are completely natural and a sign that your kombucha is a living product and has not been filtered or pasteurised."
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "Is your kombucha pasteurised?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "No. Blighty Booch is a living ferment."
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "Can I eat the SCOBY?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "Yes, it is edible and a bit like a fizzy sherbet!"
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "How much should I drink?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "Everyone’s body is different. Start with a small glass and work your way up."
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "Should I keep it in the fridge?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "Yes, always keep refrigerated as it contains live culture and will continue to ferment."
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "Are there any artificial flavours?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "No, our kombucha does not contain any artificial flavours or sweeteners."
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "Is it sugar-free?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "No, kombucha requires sugar to ferment. But the sugars are reduced by the fermentation process and converted to fructose."
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "Is there caffeine in kombucha?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "Yes, there is some residual caffeine from the tea, but less than a normal cup of tea."
+            }
+          },
+          {
+            "@type": "schema:Question",
+            "schema:name": "How many live probiotics are in each bottle?",
+            "schema:acceptedAnswer": {
+              "@type": "schema:Answer",
+              "schema:text": "This number can vary greatly, especially in naturally fermented kombucha. The range is from 1 billion to over 5 billion per serving! So, though we can’t give you an exact number today, this is something that we are working with university researchers to determine for Blighty Booch Kombucha"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
