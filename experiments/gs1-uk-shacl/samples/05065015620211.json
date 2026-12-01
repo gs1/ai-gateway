@@ -1,0 +1,432 @@
+{
+  "@context": {
+    "gs1": "https://ref.gs1.org/voc/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "gs1:Product",
+  "@id": "https://id.gs1.org/01/05065015620211",
+  "gs1:gtin": "05065015620211",
+  "gs1:pip": [
+    {
+      "@id": "https://www.adeptmodular.co.uk/adept-175-wall"
+    }
+  ],
+  "gs1:brand": {
+    "gs1:brandName": [
+      {
+        "@value": "Natural Building Systems",
+        "@language": "en"
+      }
+    ],
+    "@type": "gs1:Brand"
+  },
+  "gs1:productName": {
+    "@value": "ADEPT® 175 Wall",
+    "@language": "en"
+  },
+  "gs1:productDescription": {
+    "@value": "ADEPT® wall cassettes are fast to assemble and individually demountable, allowing zero waste alterations, easy disassembly, and re-use. A 2400 cassette weighs less than 60kg facilitating easy delivery in difficult access sites. The option to reconfigure buildings over time reduces operational costs and carbon, as well as allowing end of life disassembly and re-use of the entire building.",
+    "@language": "en"
+  },
+  "gs1:additionalProductDescription": {
+    "@value": "The ADEPT® wall system is comprised of structural insulated cassettes, so that additional primary structure is not necessary for buildings of 3 stories or less.  Standard sizes are 175mm thick, 600mm wide, and various heights from 600mm up to 2400mm, in increments of 300mm (with story heights met with variable dimension junction elements). An additional external layer of rigid wood fibre insulation offers a variety of wall build-ups for a range of thermal insulation requirements.",
+    "@language": "en"
+  },
+  "gs1:productMarketingMessage": {
+    "@value": "ADEPT® is a modular construction system made from short-cycle crops and natural materials, delivered as a precision-engineered kit-of-parts.  From fields of hemp to finished buildings, ADEPT® transforms construction crops into climate friendly, high-performance spaces — designed for disassembly and built to last.  It’s a system where every layer has a purpose, and every component contributes to a healthier way of building.  Panels and components are made from climate-neutral, breathable, moisture-buffering materials like hemp, wood-fibre, and plywood helping regulate indoor conditions naturally.  These materials capture more carbon than the upfront embodied carbon of production* enabling lightweight ADEPT® superstructures which also reduce embodied carbon and costs related to substructures. Developed by Natural Building Systems, ADEPT® is the result of years of research into material science, building physics, and regenerative design.  It’s built on collaborations — and is being scaled through a growing network of designers, makers and builders.  Together, we’re reshaping how buildings are made — from seed to system.",
+    "@language": "en"
+  },
+  "gs1:certificationInfo": [
+    {
+      "@id": "https://certcheck.ukas.com/certification/6a1ab576-3e7c-5bf5-ac34-0a6e00b36fa2",
+      "@description": "ISO9001"
+    }
+  ],
+  "schema:hasPart": {
+    "@type": "schema:FAQPage",
+    "schema:mainEntity": [
+      {
+        "@type": "schema:Question",
+        "schema:name": "What do we mean by ‘Net Carbon Negative’?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "In simple terms, ensuring that every component we make will remove more carbon from the atmosphere than it takes to make it. We also consider in detail how to minimise operational energy use and what happens when a building is altered or decommissioned, so that components can be reused."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can I get a mortgage and building insurance?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes. Mortgage and insurance companies have varying requirements, but typically need to see a building regulations completion certificate and latent defects insurance. We can help arrange this through providers such as Premier."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How much does it cost?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "This question is obviously impossible to answer without an agreed design and specification, but the system allows for a wide range of breathable interior finishes and exterior cladding options, with a corresponding cost range. There are also choices for the levels of insulation and everything else that goes into a building, such as windows and doors. Our components would typically comprise around 1/3 of the total build cost which, for a two-storey dwelling this might start at around £3,000/m²."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Why is Circular Economy important in construction?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "The circular economy seeks to create a closed loop system that reduces waste and maximizes resource efficiency, keeping materials in use for as long as possible. It is based on the principles of 'reduce, reuse, and recycle,' and involves designing products, processes, and systems that are restorative and regenerative. In contrast, the linear model of consumption is based on a 'take-make-use-dispose' approach. In construction, this means designing buildings and products that are durable, adaptable, and reusable."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How do you enable design flexibility?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Our system is designed to be invisible; it’s not expressed in either the internal finishes or external facades and can be specified in a wide range of building typologies and designs. Standard components reduce cost and lead times, while bespoke elements allow for non-standard angles and dimensions. Using a 'kit of parts' construction method combined with digital tools allows efficient mass customisation, short lead times, and a limitless range of building designs."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How are panels joined together?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We have developed a patented system of removable timber pegs with T&G cones to secure each panel. This allows rapid assembly and disassembly. Joints are taped to ensure airtightness."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can I change the layout of my house?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes! The system is designed so that wall, floor, and roof panels can be demounted and reconfigured."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How big can I go?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "For residential buildings we are limited in the UK to the upper floor at no more than 11m above ground level. For non-residential uses we can build up to 8 stories with an integrated engineered timber primary structure."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can I build it myself?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We offer an assisted self-build option, where we assemble the building envelope, internal walls, floors, and roof. Everything else, including plumbing, electrics, and internal finishes, can be installed efficiently with local tradespeople. We offer ongoing site co-ordination and supervision if needed."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do you do extensions or garden sheds?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We can provide a kit-of-parts solution for any building design, though our high-performing thermal envelope is not comparable to most off-the-peg garden sheds in terms of energy efficiency, thermal comfort, and indoor air quality. We have standardised designs or can work with your chosen designers to deliver your vision."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do you also do electrics and plumbing?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We don’t directly design and install MEP (mechanical, electrical and plumbing) systems, but we work closely with designers, suppliers and installers so that we can pre-manufacture our components to integrate with MEP services, for rapid and problem-free site assembly. We help co-ordinate MEP services at every stage of the process, reducing cost and waste."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "If I have a leak in the building, will it swell up?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "No. Our building system is breathable, meaning that moisture is regulated and the components do not swell or deform when exposed to leaks."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What’s the advantage of your system compared to other similar systems?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "The main difference between ADEPT® and other ‘box’ solutions, and conventional methods of construction, is that our system harnesses the inherent moisture and thermal buffering characteristics of an advanced hemp composite (HempSil®) in a breathable building envelope. The system is designed for rapid site assembly and future adaptability, allowing zero-waste alterations in future."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What about the MEP services, where do they go?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "MEP services are integrated into our pre-manufactured system: electrical wiring runs within the rigid wood fibre substrate; plumbing can be run in separate pre-manufactured service routes; mechanical ventilation systems have pre-installed service sleeves to allow future upgrades or alterations with minimal disruption."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What are BIM material passports?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "BIM (Building Information Modelling) allows us to track material, design, and production information with QR codes on every component. Combined with a detailed digital twin of the building, this enables cost-effective maintenance, alterations, and re-use."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is HempSil®?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "HempSil® is our advanced hemp composite made with a low-carbon mineral binder that does not contain cement or lime. Unlike hemp lime or hempcrete, it cures within a couple of days, allowing premanufacture of ready-to-use cassettes. HempSil® has high thermal mass and moisture-buffering properties, maintaining ideal internal relative humidity of 50-60%."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Where do you get your hemp supply from?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Most hemp comes from UK-based suppliers. Hemp shiv is grown in the UK and France, and the fibre in hemp fibre insulation is grown and processed in the UK."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Is this MDF?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "No. The internal partition board, Panelvent, looks like MDF but is a low-density vapour-open board with low formaldehyde content. It keeps the cassette moisture breathable."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Does the Panelvent board contain formaldehyde?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes, but it is a low formaldehyde product, containing less than MDF or other alternatives. Panelvent is sourced from sustainably managed forests."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Does your OSB contain formaldehyde?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes, we use low-formaldehyde OSB. Even 'formaldehyde-free' engineered wood releases natural biogenic formaldehyde from lignin and the drying process. Terpenes and VOCs are also naturally present."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What glues does your product contain?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "The system uses Latex and PVA glues. Latex ensures airtight seals, and PVA joins wooden components. Currently, no non-PVA alternative with lower environmental impact is available."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How long will it last?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Natural cellulose-based materials such as hemp and timber will last indefinitely if moisture content is maintained below 20%. Historical examples of hemp and timber buildings demonstrate longevity when maintained properly."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Will it catch fire?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We have carried out extensive fire tests with results ranging from REI30-REI90. Detailed test results are available on request."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is meant by ‘breathable’?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Breathable means the envelope is vapour open and moisture regulating, allowing moisture to pass through without transferring air or heat. This prevents condensation and improves indoor air quality."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What’s the difference between vapour open / breathable / moisture open / etc.?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Breathable means vapour open and moisture regulating. Synthetic insulation materials are typically vapour closed and non-breathable, which traps moisture and can lead to condensation and mould. Natural insulation materials like hemp and wood fibres allow moisture to pass through while remaining airtight, providing energy efficiency, thermal comfort, and improved indoor air quality."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Why is indoor air quality important?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Increased air tightness in buildings can reduce indoor air quality because airborne moisture may condense, allowing microbial growth. Using natural materials such as hemp and timber keeps indoor environments free from VOCs and maintains relative humidity at ideal levels for human health."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What's the price?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Costs vary according to the design and specification. The system typically comprises a small proportion of total construction costs. We work with designers to optimize other building elements to reduce overall costs and carbon. Total development costs are usually no greater than conventional methods and sometimes less."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What's the thermal conductivity?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "ADEPT® 175 cassettes are installed with variable thicknesses of rigid wood fibre insulation to achieve U-values between 0.28 W/m²K and 0.11 W/m²K depending on project specifications."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What are the dimensions of the product?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Standard wall cassettes are 600mm wide by 175mm deep, with heights up to 2400mm. Cassettes can be configured for any wall height by staggering joints and using variable height box beams. Lateral dimensional requirements are met with variable column and corner components."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What's the lifespan of the product?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Using natural materials manages moisture to avoid condensation and mould, improving longevity. If external rainscreens and roof coverings are maintained properly, our cassettes will last indefinitely."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How does it perform structurally?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "ADEPT® wall cassettes reduce the need for primary structure while allowing buildings of any height and configuration, subject to UK building regulations for residential high-rise walls."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How easy is it to use with other standard construction products and systems?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "The system is compatible with a wide range of external insulation, rainscreens, roof coverings, internal finishes, substructure, window and door systems, and MEP services."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What are the finishing options?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Internal finishes include breathable lime and clay plasters and vapour-open boards. External rainscreens include timber, panels, brick slips, and restrained masonry. External rigid wood fibre insulation allows direct application of breathable lime renders if required."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How do the cassettes go together?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "ADEPT® cassettes are fixed together using proprietary timber pegs and cones, allowing rapid installation and later adaptation or disassembly."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is the weight of a cassette?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "This varies by size, but the largest ADEPT® 175 wall cassette is 2400mm tall and weighs approximately 69kg."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What’s the embodied carbon of 2400mm size cassettes?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Based on preliminary EPD, it is -73.728 kgCO2e, separating fossil (108.432 kgCO2e) and biogenic (-182.16 kgCO2e) carbon."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Are the panels easy to assemble?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "ADEPT® cassettes can be installed by non-specialist operatives using rubber mallets and manual lifting devices. Carpentry skills are not required."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What foundation solutions do you provide?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We recommend a 175 mm × 50 mm timber sole plate on top of a standard masonry/concrete upstand, levelled to ±1 mm tolerance and fixed with resin anchors. Foundation solutions are bespoke and depend on the project site."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What delivery vehicle type, route clearance requirements and timing constraints?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "The system is human-sized. The largest cassette is 600 x 2400 x 175 mm, weighs 69kg, and can be handled by two people. Genie lifts are recommended for overhead lifting of box beams."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Installation sequence and duration – how long from module delivery to watertight shell?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Manufacture takes 4–6 weeks from design freeze. Scheduling depends on confirmed projects; continuous production may vary."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Cladding options available and durability/maintenance?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We recommend a ventilated rainscreen, but finishes are flexible: timber, tiles, brick slips, restrained masonry."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Roof configurations achievable?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Any roof type and material is available, including pitched, flat, and green roofs. We recommend ventilated roofs, and green roofs require engineer consultation for load calculations."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Internal ceiling heights achievable within module system vs. planning constraints?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Standard cassette height is 2400mm. Internal ceiling height can be increased with box beams or LVL. Extra cassettes allow higher ceilings."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Flexibility for future expansion?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "The system is composed of individually demountable components, allowing non-destructive disassembly and adaptation."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is the thermal performance & airtightness?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Structural insulated cassettes achieve U-values of 0.28 W/m²K; with additional rigid insulation, target U-values are met and cold-bridges avoided. Post-occupancy monitoring shows performance exceeds design by 20%."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is your commissioning period?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "After the first payment and design freeze, there is a one-week mobilisation period followed by ~4 weeks of manufacture, depending on project size and capacity."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do you provide Operation and maintenance manuals, warranty periods, and post-handover support?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes. We provide an O&M manual with documentation, carbon assessment, and disassembly guidance. We work with BuildZone to provide warranty for the panels."
+        }
+      }
+    ]
+  },
+  "gs1:provenanceStatement": [
+    {
+      "@value": "Precision‑engineered structural wall cassettes made in the UK using hemp‑based insulation supplied by UK manufacturer IndiNature",
+      "@language": "en"
+    }
+  ]
+}
