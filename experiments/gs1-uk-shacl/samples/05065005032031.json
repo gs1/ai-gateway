@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "gs1": "https://ref.gs1.org/voc/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@type": "gs1:FoodBeverageTobaccoProduct",
+  "@id": "https://id.gs1.org/01/05065005032031",
+  "gs1:gtin": "05065005032031",
+  "gs1:pip": [
+    {
+      "@id": "https://www.ebonicsinternational.com/product-page/sugarcane-juice-with-ginger"
+    }
+  ],
+  "gs1:brand": {
+    "gs1:brandName": [
+      {
+        "@value": "Ebonics International",
+        "@language": "en"
+      }
+    ],
+    "@type": "gs1:Brand"
+  },
+  "gs1:productName": {
+    "@value": "Sugarcane Juice with Ginger",
+    "@language": "en"
+  },
+  "gs1:productDescription": {
+    "@value": "Our refreshing and delicious sugarcane juice is made from 100% pure and natural sugarcane. It is cold-pressed to preserve the natural goodness and nutrients of the sugarcane. With no added sugars or preservatives, our sugarcane juice is a healthy and hydrating drink that is perfect for any occasion.",
+    "@language": "en"
+  },
+  "gs1:productMarketingMessage": {
+    "@value": "We source premium raw materials from Jamaica, Uganda, India, and Vietnam, and handle all processing, bottling, and delivery in-house to ensure excellence in hygiene and freshness. Our juice is frozen close to delivery to preserve its natural quality.  Our refreshing and delicious sugarcane juice is made from 100% pure and natural sugarcane. It is cold-pressed to preserve the natural goodness and nutrients of the sugarcane. With no added sugars or preservatives, our sugarcane juice is a healthy and hydrating drink that is perfect for any occasion. Whether you're looking for a tasty thirst-quencher on a hot day or a natural pick-me-up, our sugarcane juice has got you covered. Plus, it's naturally rich in antioxidants and electrolytes, making it a great choice for those looking to maintain a healthy and active lifestyle. So why wait? Try our sugarcane juice today and experience the natural goodness for yourself!",
+    "@language": "en"
+  },
+  "gs1:ingredient": [
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 1
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Sugarcane Juice",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 2
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Ginger",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 3
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Lime",
+          "@language": "en"
+        }
+      ]
+    }
+  ],
+  "gs1:consumerStorageInstructions": {
+    "@value": "Keep refrigerated and consume within 5 days. Product can be frozen for later consumption for up to 6 months.",
+    "@language": "en"
+  },
+  "gs1:servingSize": {
+    "gs1:value": {"@value": "330", "@type": "xsd:float"},
+    "gs1:unitCode": "MLT",
+    "@type": "gs1:QuantitativeValue"
+  },
+  "gs1:numberOfServingsPerPackage": {
+    "@value": "1",
+    "@type": "xsd:float"
+  },
+  "gs1:relatedImage": [
+    {
+      "@id": "https://static.wixstatic.com/media/21daba_16af3746933440bbaf50065cbb98d4d5~mv2.jpg/v1/fill/w_749,h_749,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/21daba_16af3746933440bbaf50065cbb98d4d5~mv2.jpg"
+    }
+  ]
+}
