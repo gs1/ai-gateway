@@ -1,0 +1,405 @@
+{
+  "@context": {
+    "gs1": "https://ref.gs1.org/voc/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "schema": "https://schema.org/"
+  },
+  "@type": "gs1:FoodBeverageTobaccoProduct",
+  "@id": "https://id.gs1.org/01/05060455760190",
+  "gs1:gtin": "05060455760190",
+  "gs1:pip": [
+    {
+      "@id": "https://www.superfoodio.com/product/peanut-butter-buttons-no-added-sugar/"
+    }
+  ],
+  "gs1:hasRetailers": [
+    {
+      "@id": "https://www.superfoodio.com/product/peanut-butter-buttons-no-added-sugar/",
+      "@description": "Brand website"
+    },
+    {
+      "@id": "https://www.amazon.co.uk/SUPERFOODIO-Buttons-Original-All-Natural-Ingredients/dp/B0B68ZVH26?th=1",
+      "@description": "Amazon"
+    }
+  ],
+  "gs1:brand": {
+    "gs1:brandName": [
+      {
+        "@value": "Superfoodio",
+        "@language": "en"
+      }
+    ],
+    "@type": "gs1:Brand"
+  },
+  "gs1:productName": {
+    "@value": "Peanut butter buttons",
+    "@language": "en"
+  },
+  "gs1:productDescription": {
+    "@value": "The no added sugar original flavour peanut butter buttons are the perfect, keto-friendly snack made with natural ingredients. Low carb, high in fibre, and a source of plant protein — an on-the-go peanut butter experience with no jars and no spoons!",
+    "@language": "en"
+  },
+  "gs1:additionalProductDescription": {
+    "@value": "A keto friendly, low carb snack suitable for ketogenic diets.",
+    "@language": "en"
+  },
+  "gs1:productMarketingMessage": {
+    "@value": "Superfoodio’s peanut butter buttons are the world’s first portable peanut butter snacks. Made with six natural ingredients, they’re low in carbs, high in protein, vegan, gluten-free, and keto-friendly. offering guilt-free snacking anytime, anywhere.",
+    "@language": "en"
+  },
+  "gs1:consumerStorageInstructions": {
+    "@value": "Store in a cool, dry place. Keep sealed and consume within the best-before date for optimal freshness.",
+    "@language": "en"
+  },
+  "gs1:hasAllergen": [
+    {
+      "@type": "gs1:AllergenDetails",
+      "gs1:allergenType": {
+        "@id": "gs1:AllergenTypeCode-AP"
+      },
+      "gs1:allergenLevelOfContainmentCode": {
+        "@id": "gs1:LevelOfContainmentCode-CONTAINS"
+      }
+    },
+    {
+      "@type": "gs1:AllergenDetails",
+      "gs1:allergenType": {
+        "@id": "gs1:AllergenTypeCode-AS"
+      },
+      "gs1:allergenLevelOfContainmentCode": {
+        "@id": "gs1:LevelOfContainmentCode-MAY_CONTAIN"
+      }
+    },
+    {
+      "@type": "gs1:AllergenDetails",
+      "gs1:allergenType": {
+        "@id": "gs1:AllergenTypeCode-AM"
+      },
+      "gs1:allergenLevelOfContainmentCode": {
+        "@id": "gs1:LevelOfContainmentCode-MAY_CONTAIN"
+      }
+    },
+    {
+      "@type": "gs1:AllergenDetails",
+      "gs1:allergenType": {
+        "@id": "gs1:AllergenTypeCode-AY"
+      },
+      "gs1:allergenLevelOfContainmentCode": {
+        "@id": "gs1:LevelOfContainmentCode-MAY_CONTAIN"
+      }
+    }
+  ],
+  "gs1:ingredient": [
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 1
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Cocoa butter",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 2
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Peanuts (47%)",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 3
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Dates",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 3
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Shea butter",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 3
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Coconut oil",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 3
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Sea salt",
+          "@language": "en"
+        }
+      ]
+    }
+  ],
+  "gs1:nutrientBasisQuantityType": {
+    "@id": "gs1:NutrientBasisQuantityCode-BY_MEASURE"
+  },
+  "gs1:nutrientMeasurementPrecision": {
+    "@id": "gs1:MeasurementPrecisionCode-EXACT"
+  },
+  "gs1:nutrientBasisQuantity": {
+    "gs1:value": {"@value": "100", "@type": "xsd:float"},
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:QuantitativeValue"
+  },
+  "gs1:energyPerNutrientBasis": [
+    {
+      "gs1:value": {
+        "@value": "2661",
+        "@type": "xsd:float"
+      },
+      "gs1:unitCode": "KJO",
+      "@type": "gs1:NutritionMeasurementType"
+    },
+    {
+      "gs1:value": {
+        "@value": "636",
+        "@type": "xsd:float"
+      },
+      "gs1:unitCode": "E14",
+      "@type": "gs1:NutritionMeasurementType"
+    }
+  ],
+  "gs1:fatPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "53",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:saturatedFatPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "30",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:carbohydratesPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "13",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:sugarsPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "9.6",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:saltPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "0.6",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:fibrePerNutrientBasis": {
+    "gs1:value": {
+      "@value": "7",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:proteinPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "22",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:netContent": {
+    "@type": "gs1:QuantitativeValue",
+    "gs1:value": {
+      "@value": "20",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM"
+  },
+  "gs1:dietCode": [
+    {
+      "gs1:dietType": {
+        "@id": "gs1:DietTypeCode-VEGAN"
+      },
+      "@type": "gs1:DietTypeCodeDetails"
+    },
+    {
+      "gs1:dietType": {
+        "@id": "gs1:DietTypeCode-FREE_FROM_GLUTEN"
+      },
+      "@type": "gs1:DietTypeCodeDetails"
+    }
+  ],
+  "gs1:packaging": {
+    "gs1:packagingRecyclingProcessType": [
+      {
+        "@id": "gs1:PackagingRecyclingProcessTypeCode-RECYCLABLE"
+      }
+    ],
+    "gs1:packagingType": "PO",
+    "@type": "gs1:PackagingDetails"
+  },
+  "schema:hasPart": {
+    "@type": "schema:FAQPage",
+    "schema:mainEntity": [
+      {
+        "@type": "schema:Question",
+        "schema:name": "How do I find out more about the ingredients and nutritional information of the products?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "All our products are clearly labeled with their ingredients and nutritional information. You can view this information on the product detail pages within our online shop. If you require further information, please contact us at hello@superfoodio.com."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can I buy Superfoodio snacks directly from you?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes, you can buy our snacks directly from our online shop."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can I give a Superfoodio product as a gift?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes, Superfoodio products make perfect gifts. At checkout, add the recipient’s details, a personal message, and any special instructions."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do you deliver outside of the UK and/or overseas?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Not yet, but we hope to offer international delivery soon. Follow us on social media for updates."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Who delivers my order?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We use Royal Mail and private courier services. Please note delivery times may vary due to current circumstances."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is the postage and packaging fee?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "The fee is automatically calculated at checkout based on the products purchased."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Where do Superfoodio deliver to?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We deliver to most UK addresses. If you can receive post, you can receive our deliveries."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is your returns and refund policy?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Due to food safety reasons, we do not accept returns or offer refunds unless in exceptional circumstances at our discretion."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How do you take payment?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We accept secure payments via Stripe and PayPal. You can select your preferred method at checkout."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How do I use my promotional code?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Before checkout, enter your promotional code in the designated field. Ensure the code applies to the correct product or offer."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "I am a snack loving blogger and would like to review your snacks.",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "We’d love to hear from you! Please email us at hello@superfoodio.com with your ideas."
+        }
+      }
+    ]
+  },
+  "gs1:nutritionalClaimStatement": [
+    {
+      "@value": "Keto Friendly, Low carb, No added sugar, High in plant protein, Made with natural ingredients",
+      "@language": "en"
+    }
+  ],
+  "gs1:countryOfLastProcessing": {
+    "gs1:countryCode": "GB",
+    "@type": "gs1:Country"
+  },
+  "gs1:servingSize": {
+    "gs1:value": {"@value": "20", "@type": "xsd:float"},
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:QuantitativeValue"
+  },
+  "gs1:numberOfServingsPerPackage": {
+    "@value": "1",
+    "@type": "xsd:float"
+  },
+  "gs1:relatedImage": [
+    {
+      "@id": "https://www.superfoodio.com/cdn/shop/files/5-NO-ADDED-SUGAR-BOX_-1_d98a21b9-2c11-4f5a-bea9-8106af5ae1b8.png"
+    }
+  ]
+}

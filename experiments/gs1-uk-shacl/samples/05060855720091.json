@@ -1,0 +1,294 @@
+{
+  "@context": {
+    "gs1": "https://ref.gs1.org/voc/",
+    "schema": "https://schema.org/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@type": "gs1:FoodBeverageTobaccoProduct",
+  "@id": "https://id.gs1.org/01/05060855720091",
+  "gs1:gtin": "05060855720091",
+  "gs1:pip": [
+    {
+      "@id": "https://www.superbotanic.com/products/berberine-advanced"
+    }
+  ],
+  "gs1:hasRetailers": [
+    {
+      "@id": "https://www.superbotanic.com/products/berberine-advanced?variant=44915505758527"
+    }
+  ],
+  "gs1:brand": {
+    "gs1:brandName": [
+      {
+        "@value": "Super Botanic",
+        "@language": "en"
+      }
+    ],
+    "@type": "gs1:Brand"
+  },
+  "gs1:productName": {
+    "@value": "Glucose Regulator – Berberine Advanced",
+    "@language": "en"
+  },
+  "gs1:productDescription": {
+    "@value": "Berberine is one of the most effective natural supplements available. It has many impressive clinically studied health benefits and supports your body at the molecular level. We use GlucoVantage® – the first commercially available brand of Dihydroberberine (DHB), which is an active metabolite of berberine.",
+    "@language": "en"
+  },
+  "gs1:additionalProductDescription": {
+    "@value": "Benefits of Berberine: Reduces insulin resistance, Promotes fat loss, Anti-aging, Improves mitochondrial functioning, Helps with growth hormone potentiation, Leads to longer telomeres, Improves with gut microbes, Raises ketones.",
+    "@language": "en"
+  },
+  "gs1:productMarketingMessage": {
+    "@value": "How Super Botanic Came to Be: My Story … Every product is manufactured in-house in an HACCP-certified facility, utilizing some of the most clinically proven and patented ingredients. Every month we give back 20p of every sale to a chosen charity, Restless Beings, and work directly with underprivileged communities in Gambia.",
+    "@language": "en"
+  },
+  "gs1:consumerUsageInstructions": {
+    "@value": "One capsule twice daily with food – ideally 15 minutes before food.",
+    "@language": "en"
+  },
+  "gs1:productFeatureBenefit": [
+    {
+      "@value": "Reduces insulin resistance",
+      "@language": "en"
+    },
+    {
+      "@value": "Promotes fat loss",
+      "@language": "en"
+    },
+    {
+      "@value": "Anti-aging",
+      "@language": "en"
+    },
+    {
+      "@value": "Improves mitochondrial functioning",
+      "@language": "en"
+    },
+    {
+      "@value": "Helps with growth hormone potentiation",
+      "@language": "en"
+    },
+    {
+      "@value": "Leads to longer telomeres",
+      "@language": "en"
+    },
+    {
+      "@value": "Improves with gut microbes",
+      "@language": "en"
+    },
+    {
+      "@value": "Raises ketones",
+      "@language": "en"
+    }
+  ],
+  "gs1:ingredient": [
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 1
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "GlucoVantage® (Dihydroberberine)",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 2
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Pullulan Capsule (Vegan)",
+          "@language": "en"
+        }
+      ]
+    }
+  ],
+  "packagingMaterial": [
+    {
+      "packagingMaterialType": {
+        "@id": "gs1:PackagingMaterialTypeCode-GLASS"
+      },
+      "@type": "gs1:PackagingMaterialDetails"
+    }
+  ],
+  "gs1:relatedVideo": [
+    {
+      "@id": "https://www.youtube.com/watch?v=Xs_eM_70qEA&t=4s"
+    }
+  ],
+  "gs1:dietCode": [
+    {
+      "gs1:dietType": {
+        "@id": "gs1:DietTypeCode-VEGAN"
+      },
+      "@type": "gs1:DietTypeCodeDetails"
+    }
+  ],
+  "schema:hasPart": {
+    "@type": "schema:FAQPage",
+    "schema:mainEntity": [
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is the best way to take your supplements?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "They recommend taking one supplement in the morning and one in the evening."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can your supplements be taken together?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes – all their supplements are natural and can be taken together. "
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do you use any binders or fillers?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "No – all products contain zero binders, fillers, or artificial preservatives and are 100% natural."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Are your products vegan?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes – all products are 100% vegan."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How long does it take to see a difference?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "They suggest completing a full month’s supply before evaluating the effects."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can you take your supplements if on medication?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "They do not provide medical advice; consult your GP if you are on medication."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What are your capsules made from?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "The capsules are made from 100% vegan cellulose."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Where are your products manufactured?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "All products are manufactured in the UK in their own HACCP clean room facilities in London."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Where are ingredients sourced?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Ingredients are sourced globally from countries where the most potent natural ingredients are found."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do you use sustainable packaging?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes – they use recyclable and biodegradable materials including glass refillable bottles and compostable components."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "After we place an order, how long do we receive our item?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "All orders are dispatched within 2 days using Royal Mail 48 service."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do you ship internationally?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes — to the USA, Canada and France; other international delivery is limited currently."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is your refund policy?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Return unopened orders within 30 days of receipt for a full refund; contact info@superbotanic.com with your order number."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can I cancel my subscription any time?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes — you can pause, swap, update or cancel before the cut off time (5 pm GMT Mon–Fri) the day before dispatch; after dispatch, cancellation/refund isn’t possible."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do you ship to my area?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "A full list of shipping areas is available on the site; if your region isn’tmentioned, you can contact them to check."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How soon would I expect to feel and see results?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "With consistent daily use, many people start to notice benefits within around 3–4 weeks. However, everyone is different - some may feel results sooner, while for others it may take a little longer. Factors such as diet, lifestyle, and individual health can all play a role, so consistency is key."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Do the jar and pouch have the same product?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes - both the jar and the refill pouch contain exactly the same Berberine product. The only difference is the packaging. Our refill pouches are a more eco-friendly option, while the glass jars are designed for reuse."
+        }
+      }
+    ]
+  },
+  "gs1:servingSizeDescription": [
+    {
+      "@value": "1 Capsule",
+      "@language": "en"
+    }
+  ],
+  "gs1:numberOfServingsPerPackage": {
+    "@value": "60",
+    "@type": "xsd:float"
+  },
+  "gs1:relatedImage": [
+    {
+      "@id": "https://www.superbotanic.com/cdn/shop/files/certificates_6.png"
+    }
+  ],
+  "gs1:provenanceStatement": [
+    {
+      "@value": "Formulated in the UK using plant-derived Dihydroberberine sourced from traditional herbal farms in India.",
+      "@language": "en"
+    }
+  ]
+}
