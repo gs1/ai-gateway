@@ -1,0 +1,234 @@
+{
+  "@context": {
+    "gs1": "https://ref.gs1.org/voc/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@type": "gs1:FoodBeverageTobaccoProduct",
+  "@id": "https://id.gs1.org/01/05060496872371",
+  "gs1:gtin": "05060496872371",
+  "gs1:pip": [
+    {
+      "@id": "https://schoolyardkitchen.com/products/lime-chilli-sea-salt-54-5-dark-chocolate"
+    }
+  ],
+  "gs1:brand": {
+    "gs1:brandName": [
+      {
+        "@value": "School Yard Kitchen",
+        "@language": "en"
+      }
+    ],
+    "@type": "gs1:Brand"
+  },
+  "gs1:productName": {
+    "@value": "Lime, Chilli & Sea Salt 54.5% Dark Chocolate",
+    "@language": "en"
+  },
+  "gs1:productDescription": {
+    "@value": "Lime, Chilli & Sea Salt 54.5% Dark Chocolate - 60g",
+    "@language": "en"
+  },
+  "gs1:additionalProductDescription": {
+    "@value": "Our award-winning bar, delivers an invigorating burst of citrus aroma and a bold, immediate flavour. The chilli's heat and the salt's balance, paired with the lime's refreshing zest, create a vibrant celebration of tastes.",
+    "@language": "en"
+  },
+  "gs1:productMarketingMessage": {
+    "@value": "At School Yard Kitchen, we believe in the power of food to make a difference. Our journey began with a simple yet profound vision: to create exceptional-tasting products that contribute to positive change in communities across Ghana and Scotland.  Founded as a social enterprise, School Yard Kitchen embodies a fusion of social responsibility, cultural vibrancy and culinary excellence. Our mission is to end child labour.  Our operations span across continents, with roots firmly planted in the lush fields of Ghana. Here, we work hand-in-hand with local farmers, sourcing the finest ingredients directly from the source. From vibrant chillies to rich cocoa beans, each ingredient tells a story of resilience, tradition, and community.  In our Scottish kitchen, we blend the flavours of Ghana, crafting honest, quality food products that reflect our commitment to excellence. From high-quality cooking ingredients to indulgent chocolates, snacks, and foodie gifts, each creation is a testament to our dedication to both flavour and purpose.",
+    "@language": "en"
+  },
+  "gs1:hasAllergen": [
+    {
+      "@type": "gs1:AllergenDetails",
+      "gs1:allergenType": {
+        "@id": "gs1:AllergenTypeCode-AM"
+      },
+      "gs1:allergenLevelOfContainmentCode": {
+        "@id": "gs1:LevelOfContainmentCode-MAY_CONTAIN"
+      }
+    }
+  ],
+  "gs1:ingredient": [
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 1
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Chocolate (98.6%)",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 2
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Cocoa Mass (70%)",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 3
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Sugar",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 4
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Cocoa Butter",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 5
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Sea Salt (< 1%)",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 6
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Ghanaian Chilli Flakes (< 1%)",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 7
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Lime Essence (< 1%)",
+          "@language": "en"
+        }
+      ]
+    }
+  ],
+  "gs1:nutrientBasisQuantityType": {
+    "@id": "gs1:NutrientBasisQuantityCode-BY_MEASURE"
+  },
+  "gs1:nutrientMeasurementPrecision": {
+    "@id": "gs1:MeasurementPrecisionCode-EXACT"
+  },
+  "gs1:nutrientBasisQuantity": {
+    "gs1:value": {"@value": "100", "@type": "xsd:float"},
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:QuantitativeValue"
+  },
+  "gs1:energyPerNutrientBasis": [
+    {
+      "gs1:value": {
+        "@value": "2435",
+        "@type": "xsd:float"
+      },
+      "gs1:unitCode": "KJO",
+      "@type": "gs1:NutritionMeasurementType"
+    },
+    {
+      "gs1:value": {
+        "@value": "585",
+        "@type": "xsd:float"
+      },
+      "gs1:unitCode": "E14",
+      "@type": "gs1:NutritionMeasurementType"
+    }
+  ],
+  "gs1:fatPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "40.8",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:saturatedFatPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "24.8",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:carbohydratesPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "46.8",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:sugarsPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "39.2",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:saltPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "0.64",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:proteinPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "6.7",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:netContent": {
+    "@type": "gs1:QuantitativeValue",
+    "gs1:value": {
+      "@value": "60",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM"
+  },
+  "gs1:provenanceStatement": [
+    {
+      "@value": "Made in Scotland with ethically sourced Ghanaian cocoa beans and chilli.",
+      "@language": "en"
+    }
+  ]
+}

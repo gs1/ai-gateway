@@ -1,0 +1,396 @@
+{
+  "@context": {
+    "gs1": "https://ref.gs1.org/voc/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "schema": "https://schema.org/"
+  },
+  "@type": "gs1:FoodBeverageTobaccoProduct",
+  "@id": "https://id.gs1.org/01/05060876100049",
+  "gs1:gtin": "05060876100049",
+  "gs1:pip": [
+    {
+      "@id": "https://kwerkyfoods.com/products/kwerky-powered-plant?variant=492924123549"
+    }
+  ],
+  "gs1:brand": {
+    "gs1:brandName": [
+      {
+        "@value": "Kwerky",
+        "@language": "en"
+      }
+    ],
+    "@type": "gs1:Brand"
+  },
+  "gs1:productName": {
+    "@value": "Kwerky powdered plant milk 1kg",
+    "@language": "en"
+  },
+  "gs1:productDescription": {
+    "@value": "Powdered plant milk",
+    "@language": "en"
+  },
+  "gs1:additionalProductDescription": {
+    "@value": "",
+    "@language": "en"
+  },
+  "gs1:productMarketingMessage": {
+    "@value": "KWERKY Powdered Plant Milk - the world’s first milk powder with a unique blend of oat and pea protein! With more protein power, KWERKY is here to shake up your daily routine with a delicious, kreamy boost. KWERKY packs a protein punch with its one-of-a-kind blend of oat and pea protein, giving you that extra boost your body needs. It’s perfect for your daily dose of plant-powered goodness, whether you're mixing it into your smoothie or pouring it over your cereal. More protein = more fuel for your day! Whether you're adding it to your morning breakfast smoothie, to your cereal, or even whisking it straight into your recipes, KWERKY does it all! It is as versatile as it can be, perfect for baking, soups, sauces, or even baking indulgent desserts. Why settle for less when KWERKY makes everything more delicious? Road trip? On-the-go? Jet-setting? KWERKY’s got your back, literally! Forget lugging heavy cartons and spend more time enjoying your drink. KWERKY is the pack-it-anywhere milk you can count on. It’s lighter than a feather but packs all the plant-powered goodness you need for your next sip or recipe! Slip it in your bag, and you’re good to go. We’re all about keeping it real. KWERKY is made from just 5 clean ingredients that you can pronounce. No nasties, no gums or oils. Just pure goodness, doing what they do best - making your drinks and dishes delicious. Sick of half-empty milk cartons going bad? KWERKY’s got you covered with a 24-month shelf life even after opening! Say what?! Just store it in a cool, dry place, and you’re ready to go for ages. No more rushing to finish that carton before it spoils just make what you need, when you need it. Milk cartons are 90% water, but with KWERKY, you control how much water you add. Want it thick? Light? You’re the boss! Each pouch makes up to 10 litres of milk. Yep, that’s 10 cartons worth of kreamy goodness in just one pouch. Less water, less waste, and more space in your fridge! Plus, no more paying for the water you could just pour in yourself. By skipping the water and packaging, KWERKY helps reduce water and packaging waste and even cuts down on carbon emissions during transport. Fewer trucks hauling cartons means a smaller carbon footprint for you, and more savings in your wallet. Who knew going KWERKY could feel this good? So whether you’re sipping, baking, or stirring up something tasty, KWERKY Powdered Plant Milk is the protein-packed, waste-reducing, flavour-boosting magic powder your kitchen’s been waiting for. Ready to join the KWERKY krew? Just shake, mix, and enjoy your perfect plant-based milk, one scoop at a time!",
+    "@language": "en"
+  },
+  "gs1:consumerStorageInstructions": {
+    "@value": "Store in a cool, dry place.",
+    "@language": "en"
+  },
+    "gs1:consumerUsageInstructions": [
+    {
+      "@value": "Add KWERKY powder directly into recipes and then hydrate to the desired consistency of the dish.",
+      "@language": "en"
+    }
+  ],
+  "gs1:hasAllergen": [
+    {
+      "@type": "gs1:AllergenDetails",
+      "gs1:allergenType": {
+        "@id": "gs1:AllergenTypeCode-GO"
+      },
+      "gs1:allergenLevelOfContainmentCode": {
+        "@id": "gs1:LevelOfContainmentCode-CONTAINS"
+      }
+    }
+  ],
+  "gs1:ingredient": [
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 1
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Oat Protein",
+          "@language": "en"
+        }
+      ]
+    },
+    {
+      "@type": "gs1:FoodBeverageTobaccoIngredientDetails",
+      "gs1:ingredientSequence": {
+        "@type": "xsd:integer",
+        "@value": 2
+      },
+      "gs1:ingredientName": [
+        {
+          "@value": "Pea Protein",
+          "@language": "en"
+        }
+      ]
+    }
+  ],
+  "gs1:nutrientBasisQuantityType": {
+    "@id": "gs1:NutrientBasisQuantityCode-BY_MEASURE"
+  },
+  "gs1:nutrientMeasurementPrecision": {
+    "@id": "gs1:MeasurementPrecisionCode-EXACT"
+  },
+  "gs1:nutrientBasisQuantity": {
+    "gs1:value": {"@value": "100", "@type": "xsd:float"},
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:QuantitativeValue"
+  },
+  "gs1:energyPerNutrientBasis": [
+    {
+      "gs1:value": {
+        "@value": "1820",
+        "@type": "xsd:float"
+      },
+      "gs1:unitCode": "KJO",
+      "@type": "gs1:NutritionMeasurementType"
+    },
+    {
+      "gs1:value": {
+        "@value": "435",
+        "@type": "xsd:float"
+      },
+      "gs1:unitCode": "E14",
+      "@type": "gs1:NutritionMeasurementType"
+    }
+  ],
+  "gs1:fatPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "14",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:saturatedFatPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "8.3",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:carbohydratesPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "68",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:sugarsPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "6.2",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:saltPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "0.17",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:fibrePerNutrientBasis": {
+    "gs1:value": {
+      "@value": "2.6",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:proteinPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "6.8",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:calciumPerNutrientBasis": {
+    "gs1:value": {
+      "@value": "1200",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "MGM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:vitaminB12PerNutrientBasis": {
+    "gs1:value": {
+      "@value": "3.8",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "MGM",
+    "@type": "gs1:NutritionMeasurementType"
+  },
+  "gs1:netContent": {
+    "@type": "gs1:QuantitativeValue",
+    "gs1:value": {
+      "@value": "1000",
+      "@type": "xsd:float"
+    },
+    "gs1:unitCode": "GRM"
+  },
+  "gs1:dietCode": [
+    {
+      "gs1:dietType": {
+        "@id": "gs1:DietTypeCode-FREE_FROM_GLUTEN"
+      },
+      "@type": "gs1:DietTypeCodeDetails"
+    }
+  ],
+    "gs1:nutritionalClaimStatement": [
+    {
+      "@value": "Dairy-free, nut-free, gluten-free, soy-free, no gums or additives, free from seed oils",
+      "@language": "en"
+    }
+  ],
+  "gs1:hasRetailers": [
+    {
+      "@id": "https://www.amazon.co.uk/dp/B0DQ914T1C",
+      "@description": "Amazon"
+    }
+  ],
+    "packagingMaterial": [
+    {
+      "packagingMaterialType": {
+        "@id": "gs1:PackagingMaterialTypeCode-POLYMER_LDPE"
+      },
+      "@type": "gs1:PackagingMaterialDetails"
+    }
+  ],
+    "gs1:packaging": {
+    "gs1:packagingRecyclingProcessType": [
+      {
+        "@id": "gs1:PackagingRecyclingProcessTypeCode-RECYCLABLE"
+      }
+    ],
+    "gs1:packagingType": "PO",
+    "@type": "gs1:PackagingDetails"
+  },
+  "gs1:consumerRecyclingInstructions": {
+    "@value": "Place LDPE items into your curb side bin as per instructions from your local authority",
+    "@language": "en"
+  },
+  "schema:hasPart": {
+    "@type": "schema:FAQPage",
+    "schema:mainEntity": [
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is KWERKY Plant-Based Milk Powder?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "KWERKY is a blend of oat and pea protein in powder form, ready to mix with water to create creamy plant-based milk for drinks or recipes."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How do I mix it up?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Add 2 tablespoons of KWERKY powder to 200 ml of water, stir or shake, and enjoy. Adjust water for desired creaminess."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What can I use KWERKY for?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Use KWERKY in coffees, smoothies, soups, sauces, baking, and any recipe needing a creamy plant-based twist."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Is it good for the planet?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes! KWERKY reduces food waste, packaging waste, and water waste. One pouch makes up to 10 litres of milk, and fewer trucks mean fewer emissions."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How long does KWERKY last?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "KWERKY has a 24-month shelf life, even after opening. Store in a cool, dry place."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Is KWERKY gluten-free?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes, KWERKY is 100% gluten-free with clean, plant-based ingredients."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Can KWERKY froth for coffee?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes! KWERKY froths and steams perfectly for lattes and cappuccinos."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Where’s KWERKY made?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "KWERKY is proudly made in the UK with a focus on quality and sustainability."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Does it contain sweeteners?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "No, KWERKY’s subtle sweetness comes naturally from oats—no added sweeteners."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What's the packaging made of?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Recyclable LDPE pouches that are lightweight and eco-friendly."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Why does it contain fats?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "KWERKY contains healthy fats from coconut MCT oils for energy and brain power."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What's the shelf life?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Unopened, up to 24 months. Once opened, reseal and use within 24 months."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How do I recycle the pouch?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Recycle at supermarket collection points for LDPE materials."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Is KWERKY fortified?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes, with calcium and vitamin B12 for added nutrition."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "What is MCT?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "MCT stands for medium-chain triglycerides—healthy fats from coconuts that add creaminess and energy benefits."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Does KWERKY contain gums?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "No gums—just pure plant-based ingredients without thickeners."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Is it nut-free?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Yes, KWERKY is made in a nut-free facility. Coconut is not a tree nut."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "Does KWERKY contain seed oils?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "No, KWERKY does not contain seed oils."
+        }
+      },
+      {
+        "@type": "schema:Question",
+        "schema:name": "How long does it last once mixed?",
+        "schema:acceptedAnswer": {
+          "@type": "schema:Answer",
+          "schema:text": "Once mixed, store in the fridge and consume within 2-3 days."
+        }
+      }
+    ]
+  }
+}
